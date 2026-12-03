@@ -10,9 +10,9 @@ from aiogram.types import InlineKeyboardMarkup, InlineKeyboardButton, WebAppInfo
 BOT_TOKEN = os.getenv("BOT_TOKEN")
 SUPABASE_URL = os.getenv("SUPABASE_URL", "").strip().rstrip("/").replace("/rest/v1", "")
 SUPABASE_KEY = os.getenv("SUPABASE_KEY")
-CHANNEL_ID = "@extracker_ru"
-SUPPORT_LINK = "https://t.me/ExTrackerSupport"
-PHOTO_URL = "https://wqktvtlmimvfdcogkzlf.supabase.co/storage/v1/object/public/banners/Picsart_26-11-29_18-54-27-062.png"
+CHANNEL_ID = "@thewhalex"
+SUPPORT_LINK = "https://t.me/whaIexsupport"
+PHOTO_URL = "https://wqktvtlmimvfdcogkzlf.supabase.co/storage/v1/object/public/banners/Picsart_26-12-02_23-03-00-006.png"
 
 logging.basicConfig(level=logging.INFO)
 bot = Bot(token=BOT_TOKEN)
@@ -36,12 +36,11 @@ async def check_subscription(user_id):
 # --- ТЕКСТ И КНОПКИ ГЛАВНОГО МЕНЮ ---
 def get_main_menu():
     text = (
-        "💙🐋 <b>Добро пожаловать в ExTracker!</b>\n\n"
+        "💜🐋 <b>Добро пожаловать в WhaleX!</b>\n\n"
         "Онлайн-радар крупных сделок в сетях TON и Solana. Следи за движением капитала в реальном времени.\n\n"
-        "В приложении ExTracker, кнопками ниже."
     )
     kb = InlineKeyboardMarkup(inline_keyboard=[
-        [InlineKeyboardButton(text="🐋 Открыть ExTracker", web_app=WebAppInfo(url="https://extracker-eight.vercel.app"), style="primary")],
+        [InlineKeyboardButton(text="🐋 Открыть WhaleX", web_app=WebAppInfo(url="https://extracker-eight.vercel.app"), style="primary")],
         [
             InlineKeyboardButton(text="👤 Профиль", callback_data="profile"),
             InlineKeyboardButton(text="💎 Тарифы", callback_data="plans")
